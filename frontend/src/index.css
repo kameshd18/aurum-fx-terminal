@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #f4f5f7;
+    color: #09090b;
+  }
+  code, pre, .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+}
+
+.tabular { font-variant-numeric: tabular-nums; }
+
+.panel {
+  background: #ffffff;
+  border: 1px solid #e4e4e7;
+  box-shadow: 0 1px 2px rgba(9, 9, 11, 0.04);
+}
+
+/* Harmonious light-mode adaptation for secondary workspace tabs */
+.light-shell .glass-panel {
+  background: #ffffff;
+  border: 1px solid #e4e4e7;
+  box-shadow: 0 1px 3px rgba(9, 9, 11, 0.05);
+}
+.light-shell .glass-card {
+  background: #fafafa;
+  border: 1px solid #e4e4e7;
+}
+.light-shell .text-white { color: #09090b !important; }
+.light-shell .text-zinc-100,
+.light-shell .text-zinc-200,
+.light-shell .text-slate-100,
+.light-shell .text-slate-200 { color: #18181b !important; }
+.light-shell .text-zinc-300,
+.light-shell .text-slate-300 { color: #3f3f46 !important; }
+.light-shell .text-zinc-400,
+.light-shell .text-slate-400 { color: #52525b !important; }
+.light-shell .text-zinc-500,
+.light-shell .text-slate-500 { color: #71717a !important; }
+.light-shell .bg-slate-950,
+.light-shell .bg-slate-900,
+.light-shell .bg-black\/60,
+.light-shell .bg-black\/50,
+.light-shell .bg-black\/40,
+.light-shell .bg-black\/30,
+.light-shell .bg-\[\#0d1320\]\/90,
+.light-shell .bg-slate-950\/70,
+.light-shell .bg-slate-900\/70 { background-color: #f4f4f5 !important; }
+.light-shell .bg-white\/\[0\.03\],
+.light-shell .bg-white\/\[0\.04\],
+.light-shell .bg-white\/5 { background-color: #f4f4f5 !important; }
+.light-shell .bg-slate-800,
+.light-shell .bg-zinc-800\/70 { background-color: #e4e4e7 !important; }
+.light-shell .border-slate-700,
+.light-shell .border-slate-700\/50,
+.light-shell .border-slate-700\/60,
+.light-shell .border-slate-800,
+.light-shell .border-slate-800\/60,
+.light-shell .border-white\/10,
+.light-shell .border-white\/\[0\.06\],
+.light-shell .border-white\/\[0\.07\],
+.light-shell .border-white\/\[0\.04\] { border-color: #e4e4e7 !important; }
+.light-shell .text-emerald-300,
+.light-shell .text-emerald-400 { color: #059669 !important; }
+.light-shell .text-rose-300,
+.light-shell .text-rose-400 { color: #e11d48 !important; }
+.light-shell .text-amber-300,
+.light-shell .text-amber-200 { color: #b45309 !important; }
+.light-shell .text-violet-300 { color: #6d28d9 !important; }
+.light-shell .text-sky-300 { color: #0369a1 !important; }
+.light-shell .bg-emerald-500.text-zinc-950,
+.light-shell .bg-emerald-500.text-slate-950,
+.light-shell .bg-amber-400.text-slate-950,
+.light-shell .bg-amber-400\/90.text-slate-950 { color: #ffffff !important; }
+.light-shell .bg-emerald-500 { background-color: #059669 !important; }
+.light-shell pre { background-color: #18181b !important; color: #e4e4e7 !important; border-color: #27272a !important; }
+.light-shell input,
+.light-shell select,
+.light-shell textarea { background-color: #ffffff !important; color: #09090b !important; border-color: #d4d4d8 !important; }
+
+.scrollbar-thin::-webkit-scrollbar { height: 5px; width: 5px; }
+.scrollbar-thin::-webkit-scrollbar-thumb { background: #d4d4d8; border-radius: 999px; }
+.scrollbar-thin::-webkit-scrollbar-track { background: transparent; }
+
+@keyframes tickPulse {
+  0% { background-color: rgba(5, 150, 105, 0.14); }
+  100% { background-color: transparent; }
+}
+.tick-pulse { animation: tickPulse 0.6s ease-out; }
+
+/* Dark Theme Override (toggled via Sun/Moon button in topbar) */
+.theme-dark { filter: invert(0.92) hue-rotate(180deg); background: #09090b; }
+.theme-dark img,
+.theme-dark .tradingview-widget-container,
+.theme-dark canvas { filter: invert(1) hue-rotate(180deg); }
